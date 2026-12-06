@@ -1,0 +1,31 @@
+{
+  "fields": {
+    "ts": "record.at",
+    "line": "record.number",
+    "kind": "event",
+    "tool": "detail.tool",
+    "args": "detail.parameters",
+    "call_id": "detail.id",
+    "text": "detail.message",
+    "output": "detail.result",
+    "status": "detail.state"
+  },
+  "kinds": {
+    "invoke": "tool_call",
+    "return": "tool_output",
+    "human": "user",
+    "agent": "assistant"
+  },
+  "tool_categories": {
+    "Pause": "sleep",
+    "Poll": "wait",
+    "Delegate": "spawn",
+    "Shell": "shell"
+  },
+  "spawn": {
+    "model": "engine",
+    "effort": "effort_level",
+    "task": "label",
+    "effort_supported": true
+  }
+}

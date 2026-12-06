@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+auth.json
+.credentials.json
+.ai/
+.lt/
+.codex-bridge/
+.claude-bridge/
+.grok-bridge/
+*.log
+*.sqlite3
+*.zip
